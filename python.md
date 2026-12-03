@@ -46,7 +46,6 @@ Most of my teaching takes place in [jupyter notebooks](https://jupyter-notebook.
 - [project jupyter][jupyter] developed from [ipython](http://ipython.org)
 
 - notebooks have certain advantages, especially for teaching:
-
     - scientific notebooks for systematic search for novel discoveries (science), such as Kepler who discovered the moons of jupyter after meticuously recording his astronomical observations in his famous notebooks
     - combine text (including math), computing, __and__ visualization
     - great for teaching
@@ -55,15 +54,17 @@ Most of my teaching takes place in [jupyter notebooks](https://jupyter-notebook.
     - [gallery][jup_gallery] of interesting notebooks; [earth science section][jup_earthsci]
     - [keyboard shortcuts][jup_keyboard]
     - cross-platform, as they work in browser (recommendation: firefox, chrome)
-    
 
+#### Intersting Python / Jupyter Packages
+
+- [Ice Cream](https://github.com/gruns/icecream) (`ic`) -- convenience for debugging
+- Curated list of [jupyter tools](https://github.com/markusschanta/awesome-jupyter) (via the [talk python podcast](https://talkpython.fm/episodes/show/394/awesome-jupyter-libraries-and-extensions-in-2022))
     
+   
 #### Writing in jupyter notebooks
 
 - [latex][latex] 
-
     - the "not so short introduction to latex" ([lshort][lshort])
-
 - [markdown][md]
     - [markdown tutorial](https://www.markdowntutorial.com)
 
@@ -78,6 +79,7 @@ Here are a few examples of the general use of matplotlib:
 - [Matplotlib Packages / "extensions"](https://matplotlib.org/mpl-third-party/)
 - [dufte](https://github.com/nschloe/dufte): This package creates clean and beautiful plots that work on light and dark backgrounds. Inspired by the work of Edward Tufte.
 - great matplotlib "book" (PDF): [Scientific Visualization: Python + Matplotlib](https://github.com/rougier/scientific-visualization-book) by Nicolas Rougier
+- [Science Plots](https://github.com/garrettj403/SciencePlots) for pretty figures
 
 ### On the Use of Color
 - the colors in matplotlib have names
@@ -94,13 +96,10 @@ All figures should be well readable. Usually, a figure used in a publication is 
 
 A great way to adapt the styles in matplotlib (e.g. for presentations or figures) are [stylesheets](https://matplotlib.org/stable/users/explain/customizing.html), as [demo-ed here for a presentation](https://matplotlib.org/stable/users/explain/customizing.html#defining-your-own-style), predominantly with larger font-sizes than default, but you could also increase the linewidth, for example.
 
-#### Intersting Python / Jupyter Packages
-- [Ice Cream](https://github.com/gruns/icecream) (`ic`) -- convenience for debugging
-- [Science Plots](https://github.com/garrettj403/SciencePlots) for pretty figures
-- Curated list of [jupyter tools](https://github.com/markusschanta/awesome-jupyter) (via the [talk python podcast](https://talkpython.fm/episodes/show/394/awesome-jupyter-libraries-and-extensions-in-2022))
 
 
-### Python and geographic data / geocomputation / GIS
+
+## Python and geographic data / geocomputation / GIS
 - online book, with Jakub Nowosad: [Geocomputation with Python](https://py.geocompx.org)
 - Working with Spatial Data in Python, [OpenGeoHub Summer School](https://geobgu.xyz/presentations/p_2023_ogh/)
 - [Computational modelling of terrains](https://tudelft3d.github.io/terrainbook/)
