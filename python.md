@@ -40,24 +40,6 @@ Despite the fact that python is a general programming language and has intrinsic
 - [pint](https://pint.readthedocs.io/en/stable/): define, operate and manipulate physical quantities
 - [SymPy](https://www.sympy.org/en/index.html): symbolic math 
 
-### matplotlib
-A plotting/visualisation environment that can conveniently be called directly from python
-
-- [Matplotlib Figures](https://matplotlib.org/matplotblog/posts/an-inquiry-into-matplotlib-figures/)
-- [pyplot vs. object-oriented plotting](https://matplotlib.org/matplotblog/posts/pyplot-vs-object-oriented-interface/)
-- [The Python Graph Gallery](https://www.python-graph-gallery.com)
-- [Matplotlib Forum](https://discourse.matplotlib.org/)
-- [Matplotlib Packages / "extensions"](https://matplotlib.org/mpl-third-party/)
-- [dufte](https://github.com/nschloe/dufte): This package creates clean and beautiful plots that work on light and dark backgrounds. Inspired by the work of Edward Tufte.
-- great matplotlib "book" (PDF): [Scientific Visualization: Python + Matplotlib](https://github.com/rougier/scientific-visualization-book) by Nicolas Rougier
-
-#### On the Use of Color
-- [SciPy 2015 video](https://www.youtube.com/watch?v=xAoljeRJ3lU) on developing the then novel default color map 
-- [paper by Stoelzle and Stein](https://hess.copernicus.org/preprints/hess-2021-118/): "Rainbow colors distort and mislead research in hydrology – guidance for better visualizations and science communication" in HESSD
-- nature paper: Crameri, F., Shephard, G.E. & Heron, P.J. The misuse of colour in science communication. Nat Commun 11, 5444 (2020). [https://doi.org/10.1038/s41467-020-19160-7][mpl_color_nature]
-- [colorspace: A Python toolbox for colors and palettes](https://www.zeileis.org/news/python_colorspace/)
-- [What is a color space?](https://www.makingsoftware.com/chapters/color-spaces-models-and-gamuts)
-
 ### ipython / project jupyter
 Most of my teaching takes place in [jupyter notebooks](https://jupyter-notebook.readthedocs.io/en/stable/) or in [JupyterLab](https://jupyterlab.readthedocs.io/en/latest/)
 
@@ -84,6 +66,33 @@ Most of my teaching takes place in [jupyter notebooks](https://jupyter-notebook.
 
 - [markdown][md]
     - [markdown tutorial](https://www.markdowntutorial.com)
+
+## matplotlib
+A plotting/visualisation environment that can conveniently be called directly from python
+
+Here are a few examples of the general use of matplotlib:
+- [Matplotlib Figures](https://matplotlib.org/matplotblog/posts/an-inquiry-into-matplotlib-figures/)
+- [pyplot vs. object-oriented plotting](https://matplotlib.org/matplotblog/posts/pyplot-vs-object-oriented-interface/)
+- [The Python Graph Gallery](https://www.python-graph-gallery.com)
+- [Matplotlib Forum](https://discourse.matplotlib.org/)
+- [Matplotlib Packages / "extensions"](https://matplotlib.org/mpl-third-party/)
+- [dufte](https://github.com/nschloe/dufte): This package creates clean and beautiful plots that work on light and dark backgrounds. Inspired by the work of Edward Tufte.
+- great matplotlib "book" (PDF): [Scientific Visualization: Python + Matplotlib](https://github.com/rougier/scientific-visualization-book) by Nicolas Rougier
+
+### On the Use of Color
+- the colors in matplotlib have names
+- ther are a set of colorbars that are designed to be "perceptually uniform" (i.e., designed such that a certain delta in the shaded value corresponds to a certain change in the perception of color). These are `viridis`, `plasma`, `inferno`, `magma`, and `cividis`. These are also designed such that if you print them in black and white / grey the same order persists. If you want to read more on the background: it is advisable to change one skalar of the HSL colorspace (hue, saturation, level), and not of the RGB (red, green, blue) [colorspace](https://www.makingsoftware.com/chapters/color-spaces-models-and-gamuts). For categorical data (e.g., colours for shading segments of a pie chart, that might be as different as possible), "Qualitative colormaps" are very useful. This is the [Colormap reference](https://matplotlib.org/stable/gallery/color/colormap_reference.html). If you don't need a colorbar, but named color sequences, [these are great options](https://matplotlib.org/stable/gallery/color/color_sequences.html). You can [access some predifined colours by name](https://matplotlib.org/stable/gallery/color/named_colors.html)
+
+Some more background of colours:
+- [SciPy 2015 video](https://www.youtube.com/watch?v=xAoljeRJ3lU) on developing the then novel default color map 
+- [paper by Stoelzle and Stein](https://hess.copernicus.org/preprints/hess-2021-118/): "Rainbow colors distort and mislead research in hydrology – guidance for better visualizations and science communication" in HESSD
+- nature paper: Crameri, F., Shephard, G.E. & Heron, P.J. The misuse of colour in science communication. Nat Commun 11, 5444 (2020). [https://doi.org/10.1038/s41467-020-19160-7][mpl_color_nature]
+- [colorspace: A Python toolbox for colors and palettes](https://www.zeileis.org/news/python_colorspace/)
+
+### Presentations vs. Publications
+All figures should be well readable. Usually, a figure used in a publication is not well readable when used in a presentation (e.g., labels are usually too small).
+
+A great way to adapt the styles in matplotlib (e.g. for presentations or figures) are [stylesheets](https://matplotlib.org/stable/users/explain/customizing.html), as [demo-ed here for a presentation](https://matplotlib.org/stable/users/explain/customizing.html#defining-your-own-style), predominantly with larger font-sizes than default, but you could also increase the linewidth, for example.
 
 #### Intersting Python / Jupyter Packages
 - [Ice Cream](https://github.com/gruns/icecream) (`ic`) -- convenience for debugging
@@ -162,6 +171,7 @@ For editing text and data files, a good text editor is a must. Here are some rec
 - mac OS: 
     - [textmate][TM]
     - [Sub Etha Edit](https://subethaedit.net)
+    - [Nova](https://nova.app/)
 - cross-platform: 
     - [Sublime Text][sublime], 
     - [notepad++](https://notepad-plus-plus.org/)
